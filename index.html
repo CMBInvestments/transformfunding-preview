@@ -132,7 +132,7 @@ img,svg{display:block;max-width:100%}
 
 /* ============ 11. LAYOUT: NAV ============ */
 .util{background:var(--c-deep);color:#a9bbb5;font-size:13px}
-.util .container{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.util .container{display:flex;justify-content:flex-end;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
 .util a:hover{color:#fff}
 .nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--c-bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-line)}
 .nav .container{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
@@ -213,15 +213,7 @@ img,svg{display:block;max-width:100%}
 .footer .logo{color:#fff;margin-bottom:14px}
 .footer__legal{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;font-size:12px;line-height:1.7;display:grid;gap:8px}
 
-/* ============ 16. COMPONENT LIBRARY SECTION ============ */
 .lib{display:grid;gap:28px}
-.lib__row{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;padding-bottom:28px;border-bottom:1px solid var(--c-line)}
-.lib__row:last-child{border:0}
-.lib__name{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c-muted);padding-top:6px}
-.lib__demo{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start}
-.swatches{display:flex;gap:10px;flex-wrap:wrap}
-.swatch{width:92px}.swatch i{display:block;height:54px;border-radius:10px;border:1px solid var(--c-line);margin-bottom:6px}
-.swatch b{font-size:11.5px;display:block}.swatch span{font-size:11px;color:var(--c-muted)}
 
 /* sticky mobile CTA */
 .mbar{display:none}
@@ -241,7 +233,6 @@ img,svg{display:block;max-width:100%}
   .nav__cta .btn--outline{display:none}
   .util .container{justify-content:center}
   .compare__row{grid-template-columns:1fr 1fr 1fr;font-size:12.5px}.compare__row>div{padding:12px 10px}
-  .lib__row{grid-template-columns:1fr}
   .footer__cols{grid-template-columns:1fr}
   .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--c-surface);border-top:1px solid var(--c-line);padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));gap:10px}
   .mbar .btn{flex:1}
@@ -272,7 +263,6 @@ img,svg{display:block;max-width:100%}
 </svg>
 
 <div class="util"><div class="container">
-  <span>Direct lender for real estate investors · New Jersey</span>
   <span><a href="tel:7328776470">(732) 877-6470</a> &nbsp;·&nbsp; <a href="mailto:info@transformfunding.com">info@transformfunding.com</a></span>
 </div></div>
 
@@ -284,14 +274,12 @@ img,svg{display:block;max-width:100%}
         <a href="#">Fix &amp; Flip<small>Acquisition + rehab funding</small></a>
         <a href="#">New Construction<small>Ground-up draw financing</small></a>
         <a href="#">Bridge Loans<small>Residential &amp; commercial</small></a>
-        <a href="#">Rental &amp; Short-Term Stay<small>Long-term hold and Airbnb</small></a>
         <a href="#">Multi-Family Development</a>
       </div></div>
     <div class="menu__item"><a class="menu__link" href="#">Refinance</a>
       <div class="menu__drop"><a href="#">Cash-Out Refinance</a><a href="#">Rate &amp; Term Refinance</a></div></div>
     <div class="menu__item"><a class="menu__link" href="#calculator">Deal Calculator</a></div>
     <div class="menu__item"><a class="menu__link" href="#how">How It Works</a></div>
-    <div class="menu__item"><a class="menu__link" href="#">Our Team</a></div>
   </nav>
   <div class="nav__cta"><a class="btn btn--outline btn--sm" href="#">Book a Call</a><a class="btn btn--primary btn--sm" href="#">Apply Now</a></div>
 </div></header>
@@ -299,7 +287,6 @@ img,svg{display:block;max-width:100%}
 <!-- ============ HERO ============ -->
 <section class="hero"><div class="container hero__grid">
   <div class="hero__copy">
-    <span class="eyebrow">Direct real estate lender</span>
     <h1 class="h1">Capital that moves at the <span class="hl">speed of your deal.</span></h1>
     <p class="lead">Transform Funding is a direct lender for acquisitions, rehabs, construction and refinances. In-house decisions, asset-based underwriting, and a team that knows real estate from the ground up.</p>
     <div class="hero__actions">
@@ -414,7 +401,7 @@ img,svg{display:block;max-width:100%}
 <section class="section" id="programs"><div class="container">
   <div class="sec-head"><div class="sec-head__copy"><span class="eyebrow">Loan programs</span><h2 class="h2">One lender for every stage of the deal.</h2></div>
     <p class="lead" style="max-width:420px">Short-term capital structured around your asset and your exit, from acquisition through stabilization or sale.</p></div>
-  <div class="grid-4" id="programGrid"></div>
+  <div class="grid-3" id="programGrid"></div>
 </div></section>
 
 <!-- ============ WHY ============ -->
@@ -453,32 +440,11 @@ img,svg{display:block;max-width:100%}
     <div class="cta__actions"><a class="btn btn--accent" href="#">Apply Now</a><a class="btn btn--ghost-light" href="#">Book Appointment</a></div></div>
 </div></section>
 
-<!-- ============ COMPONENT LIBRARY ============ -->
-<section class="section section--white" id="components"><div class="container">
-  <div class="sec-head"><div class="sec-head__copy"><span class="eyebrow">Design system</span><h2 class="h2">Reusable component library</h2><p class="lead">Every block above is built from these pieces and a single token set, so new pages (Fix &amp; Flip, New Construction, etc.) assemble without redesigning anything. In Webflow these map directly to Components + Variables.</p></div></div>
-  <div class="lib">
-    <div class="lib__row"><div class="lib__name">Color tokens</div><div class="swatches">
-      <div class="swatch"><i style="background:#0d1b18"></i><b>Ink</b><span>--c-ink</span></div>
-      <div class="swatch"><i style="background:#0a6b5a"></i><b>Primary</b><span>--c-primary</span></div>
-      <div class="swatch"><i style="background:#e6f3ef"></i><b>Primary 50</b><span>--c-primary-50</span></div>
-      <div class="swatch"><i style="background:#c6f26b"></i><b>Accent</b><span>--c-accent</span></div>
-      <div class="swatch"><i style="background:#f6f8f6"></i><b>Background</b><span>--c-bg</span></div>
-      <div class="swatch"><i style="background:#dfe6e2"></i><b>Line</b><span>--c-line</span></div></div></div>
-    <div class="lib__row"><div class="lib__name">Type scale</div><div style="display:grid;gap:8px"><div class="h1" style="font-size:44px">Heading 1</div><div class="h2" style="font-size:30px">Heading 2</div><div class="h3">Heading 3</div><div class="lead" style="font-size:16px">Lead / body text, Manrope 400–800</div></div></div>
-    <div class="lib__row"><div class="lib__name">Button</div><div class="lib__demo"><a class="btn btn--primary">Primary</a><a class="btn btn--accent">Accent</a><a class="btn btn--outline">Outline</a><a class="btn btn--primary btn--sm">Small</a></div></div>
-    <div class="lib__row"><div class="lib__name">Badge</div><div class="lib__demo"><span class="badge">Default</span><span class="badge badge--warn">Warning</span><span class="badge badge--dark" style="background:var(--c-deep)">On dark</span></div></div>
-    <div class="lib__row"><div class="lib__name">Form field</div><div class="lib__demo" style="width:100%"><div class="field" style="min-width:220px"><label class="field__label">Label</label><div class="input-group"><span class="input-group__pre">$</span><input class="input" value="250,000"></div><span class="field__hint">Helper text</span></div><div class="field" style="min-width:220px"><label class="field__label">Slider <output>60%</output></label><input class="range" type="range" style="--fill:60%" value="60"></div><div class="seg" style="min-width:240px"><button aria-pressed="true">Option A</button><button aria-pressed="false">Option B</button></div></div></div>
-    <div class="lib__row"><div class="lib__name">Card (link)</div><div class="lib__demo"><div class="card card--link" style="max-width:300px"><div class="card__icon"><svg><use href="#i-hammer"/></svg></div><h3 class="h3">Card title</h3><p class="card__text">Reusable program, feature or resource card.</p><span class="card__more">Explore →</span></div></div></div>
-    <div class="lib__row"><div class="lib__name">Stat (on dark)</div><div class="lib__demo"><div style="background:var(--c-deep);padding:22px;border-radius:14px;display:flex;gap:36px"><div class="stat stat--lg"><span class="stat__label">Large</span><span class="stat__value">$478,000</span></div><div class="stat"><span class="stat__label">Standard</span><span class="stat__value" style="color:#fff">$4,382</span></div></div></div></div>
-    <div class="lib__row"><div class="lib__name">Section header</div><div class="sec-head" style="margin:0"><div class="sec-head__copy"><span class="eyebrow">Eyebrow</span><h2 class="h3" style="font-size:26px">Section title with supporting lead</h2></div></div></div>
-  </div>
-</div></section>
-
 <footer class="footer"><div class="container">
   <div class="footer__cols">
     <div><a class="logo" href="#"><span class="logo__mark"><svg><use href="#i-check"/></svg></span>Transform Funding</a><p>Direct capital for real estate investors and developers across New Jersey.</p></div>
     <div><h4>Programs</h4><ul><li><a href="#">Fix &amp; Flip</a></li><li><a href="#">New Construction</a></li><li><a href="#">Residential Bridge</a></li><li><a href="#">Commercial Bridge</a></li></ul></div>
-    <div><h4>More loans</h4><ul><li><a href="#">Short-Term Stay</a></li><li><a href="#">Multi-Family</a></li><li><a href="#">Cash-Out Refinance</a></li><li><a href="#">Refinance</a></li></ul></div>
+    <div><h4>More loans</h4><ul><li><a href="#">Multi-Family</a></li><li><a href="#">Cash-Out Refinance</a></li><li><a href="#">Refinance</a></li></ul></div>
     <div><h4>Contact</h4><ul><li><a href="tel:7328776470">(732) 877-6470</a></li><li><a href="mailto:info@transformfunding.com">info@transformfunding.com</a></li><li><a href="#">Our Team</a></li><li><a href="#calculator">Deal Calculator</a></li></ul></div>
   </div>
   <div class="footer__legal"><span>© 2026 Transform Funding Group. All rights reserved.</span>
@@ -494,8 +460,6 @@ const PROGRAMS=[
  {icon:'build',t:'New Construction',d:'Ground-up financing from foundation to finish.',tags:['Draw schedule']},
  {icon:'bridge',t:'Residential Bridge',d:'Short-term capital to buy, renovate or transition.',tags:['Fast close']},
  {icon:'office',t:'Commercial Bridge',d:'Bridge financing for income-producing assets.',tags:['Commercial']},
- {icon:'key',t:'Rental Loans',d:'Long-term hold financing for rental portfolios.',tags:['Buy & hold']},
- {icon:'home',t:'Short-Term Stay',d:'Loans built for Airbnb and short-term rentals.',tags:['STR']},
  {icon:'units',t:'Multi-Family',d:'Development financing for multi-family projects.',tags:['Development']},
  {icon:'cycle',t:'Refinance',d:'Rate-and-term and cash-out refinance solutions.',tags:['Cash-out']}
 ];
