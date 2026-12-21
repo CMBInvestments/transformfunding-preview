@@ -207,13 +207,6 @@ section[id]{scroll-margin-top:84px}
 .mini-out .stat__value{color:var(--c-accent);font-size:26px}
 .mini-link{display:block;text-align:center;margin-top:14px;font-size:14px;font-weight:700;color:#c6f26b}
 .mini-link:hover{text-decoration:underline}
-.proof{background:var(--c-surface);border-bottom:1px solid var(--c-line);border-top:1px solid var(--c-line)}
-.proof .container{padding-top:28px;padding-bottom:20px}
-.proof__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.stat-tile{display:grid;gap:2px}
-.stat-tile b{font-size:clamp(20px,2.4vw,28px);font-weight:800;letter-spacing:-.02em}
-.stat-tile span{font-size:13.5px;color:var(--c-muted)}
-.proof__note{font-size:12px;color:var(--c-muted);margin-top:14px}
 .card__cta{margin-top:6px}
 .calc__shell{display:grid;grid-template-columns:1.05fr .95fr;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-2);border:1px solid var(--c-line);background:var(--c-surface)}
 .section--white .calc__shell{box-shadow:var(--sh-1)}
@@ -239,7 +232,6 @@ select.input{appearance:auto}
 .field .input[aria-invalid="true"]{border-color:var(--c-danger)}
 .footer .logo{margin-bottom:14px}
 @media(max-width:1020px){
-  .proof__grid{grid-template-columns:1fr 1fr}
   .quote{grid-template-columns:1fr;gap:36px}
   .faq-side{position:static}
   .nav__phone{display:none}
@@ -247,7 +239,6 @@ select.input{appearance:auto}
 @media(max-width:620px){
   .hero{padding:44px 0 56px}
   .mini-grid,.mini-out{grid-template-columns:1fr}
-  .proof__grid{grid-template-columns:1fr 1fr;gap:16px}
 }
 </style>
 </head>
@@ -302,17 +293,6 @@ select.input{appearance:auto}
     <a class="btn btn--accent btn--block" href="#quote" data-program="Fix & Flip" data-fromcalc>Get this quote</a>
     <a class="mini-link" href="#calculator">See the full breakdown →</a>
   </aside>
-</div></section>
-
-<!-- PROOF -->
-<section class="proof" aria-label="At a glance"><div class="container">
-  <div class="proof__grid">
-    <div class="stat-tile"><b>[00]+ years</b><span>lending to investors</span></div>
-    <div class="stat-tile"><b>$[000]M+</b><span>funded</span></div>
-    <div class="stat-tile"><b>[00] days</b><span>typical close</span></div>
-    <div class="stat-tile"><b>NMLS #[00000]</b><span>licensed in [states]</span></div>
-  </div>
-  <p class="proof__note">Placeholder figures. Replace with verified numbers from Transform Funding before launch.</p>
 </div></section>
 
 <!-- PROGRAMS -->
