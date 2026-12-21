@@ -198,6 +198,7 @@ section[id]{scroll-margin-top:84px}
 .nav__phone:hover{color:var(--c-link)}
 .hero{padding:72px 0 80px}
 .h1__rate{display:block;margin-top:14px;font-size:.42em;font-weight:800;letter-spacing:-.01em;line-height:1.2;color:var(--c-link)}
+.hero__fine{margin:10px 0 0;max-width:52ch;font-size:12px;line-height:1.5;color:var(--c-muted,#5b6b66)}
 .hero__panel-title{font-size:20px;font-weight:800;letter-spacing:-.02em;color:#fff}
 .hero__panel-sub{font-size:13.5px;color:#a9bbb5;margin:2px 0 18px}
 .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
@@ -272,12 +273,13 @@ select.input{appearance:auto}
 <!-- HERO -->
 <section class="hero" id="top"><div class="container hero__grid">
   <div class="hero__copy">
-    <h1 class="h1">Capital that moves at the <span class="hl">speed of your deal.</span> <span class="h1__rate">Rates as low as 8.9%</span></h1>
+    <h1 class="h1">Capital that moves at the <span class="hl">speed of your deal.</span> <span class="h1__rate">Rates as low as 8.9%*</span></h1>
     <p class="lead">Fast, flexible financing for acquisitions, rehabs, construction and refinances. Asset-based underwriting and in-house decisions, so you can close with confidence.</p>
     <div class="hero__actions">
       <a class="btn btn--primary" href="#quote" data-program="">Get a Quote</a>
       <a class="btn btn--outline" href="tel:7328776470">Call (732) 877-6470</a>
     </div>
+    <p class="hero__fine">*Rates as low as 8.9% are for qualified borrowers on select programs and are subject to underwriting, program and borrower qualification. Rates vary.</p>
   </div>
   <aside class="hero__panel" aria-label="Quick estimate">
     <h2 class="hero__panel-title">Quick estimate</h2>
@@ -324,8 +326,8 @@ select.input{appearance:auto}
         <span class="field__hint">Estimated value once work is complete.</span></div>
       <div class="field"><label class="field__label" for="term">Loan term <output id="oTerm">12 mo</output></label>
         <input class="range" type="range" id="term" min="6" max="24" step="1" value="12"></div>
-      <div class="field"><label class="field__label" for="rate">Interest rate (illustrative) <output id="oRate">11.0%</output></label>
-        <input class="range" type="range" id="rate" min="7" max="16" step="0.25" value="11"></div>
+      <div class="field"><label class="field__label" for="rate">Interest rate (illustrative) <output id="oRate">8.9%</output></label>
+        <input class="range" type="range" id="rate" min="8.9" max="16" step="0.1" value="8.9"></div>
       <div class="field"><label class="field__label" for="adv">Purchase financed <output id="oAdv">90%</output></label>
         <input class="range" type="range" id="adv" min="50" max="100" step="1" value="90"></div>
       <details class="adv"><summary>Advanced assumptions</summary>
@@ -434,7 +436,7 @@ select.input{appearance:auto}
     <div><h4>Contact</h4><ul><li><a href="tel:7328776470">(732) 877-6470</a></li><li><a href="mailto:info@transformfunding.com">info@transformfunding.com</a></li><li><a href="#quote" data-program="">Get a quote</a></li></ul></div>
   </div>
   <div class="footer__legal"><span>© 2026 Transform Funding Group. All rights reserved.</span>
-    <span>Loans are for business-purpose investment real estate. Subject to underwriting and approval. Terms vary by program. NMLS and state licensing information to be added here before launch. Concept mockup, not the live site.</span></div>
+    <span>*Rates as low as 8.9% are available to qualified borrowers on select programs and are subject to underwriting, program and borrower qualification. Rates vary based on loan amount, leverage, property type, experience and market conditions, and are subject to change without notice. Loans are for business-purpose investment real estate. Subject to underwriting and approval. Terms vary by program. NMLS and state licensing information to be added here before launch. Concept mockup, not the live site.</span></div>
 </div></footer>
 
 <div class="mbar"><a class="btn btn--outline btn--sm" href="tel:7328776470">Call</a><a class="btn btn--accent btn--sm" href="#quote" data-program="">Get a Quote</a></div>
@@ -474,9 +476,9 @@ document.querySelectorAll('.acc__btn').forEach(b=>b.addEventListener('click',()=
 
 /* ===== Calculator ===== */
 const MODES={
- flip:{program:'Fix & Flip',price:'Purchase price',rehab:'Rehab budget',v:{price:350000,rehab:80000,arv:560000,term:12,rate:11,adv:90,rehabPct:100,cap:75}},
- build:{program:'New Construction',price:'Land / lot cost',rehab:'Construction budget',v:{price:250000,rehab:450000,arv:1100000,term:14,rate:11.5,adv:80,rehabPct:90,cap:70}},
- bridge:{program:'Bridge Loan',price:'Property value / price',rehab:'Improvements (optional)',v:{price:900000,rehab:0,arv:1100000,term:12,rate:10.5,adv:70,rehabPct:0,cap:70}}
+ flip:{program:'Fix & Flip',price:'Purchase price',rehab:'Rehab budget',v:{price:350000,rehab:80000,arv:560000,term:12,rate:8.9,adv:90,rehabPct:100,cap:75}},
+ build:{program:'New Construction',price:'Land / lot cost',rehab:'Construction budget',v:{price:250000,rehab:450000,arv:1100000,term:14,rate:8.9,adv:80,rehabPct:90,cap:70}},
+ bridge:{program:'Bridge Loan',price:'Property value / price',rehab:'Improvements (optional)',v:{price:900000,rehab:0,arv:1100000,term:12,rate:8.9,adv:70,rehabPct:0,cap:70}}
 };
 const money=n=>(n<0?'-':'')+'$'+Math.round(Math.abs(n)).toLocaleString('en-US');
 const num=id=>parseFloat(String($('#'+id).value).replace(/[^0-9.]/g,''))||0;
